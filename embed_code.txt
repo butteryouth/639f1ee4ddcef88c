@@ -1,0 +1,21 @@
+Video URL:
+https://butteryouth.github.io/player/?list=https://raw.githubusercontent.com/butteryouth/639f1ee4ddcef88c/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://butteryouth.github.io/player/?list=https://raw.githubusercontent.com/butteryouth/639f1ee4ddcef88c/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (SDH): https://user-images.lasyhost.tech/subtitles/e348d3f17ec2d1cba56b98b15a52c34a.srt
+  - ara (Subtitle 2): https://user-images.lasyhost.tech/subtitles/fce1e03013079e67487ab0e866ec7130.srt
+  - ger (Subtitle 3): https://user-images.lasyhost.tech/subtitles/ed78bb0cadee6cf7ab3956f6951087e5.srt
+  - spa (Subtitle 4): https://user-images.lasyhost.tech/subtitles/1a38387e3b76c2f50508cec9b90567b2.srt
+  - spa (Europe): https://user-images.lasyhost.tech/subtitles/9a95c2fd1859c1eda37f92d215a6460c.srt
+  - fre (Subtitle 6): https://user-images.lasyhost.tech/subtitles/7c6ab9e7d9e95945dec9cf2481fdff9c.srt
+  - hin (Forced): https://user-images.lasyhost.tech/subtitles/953d885f6afdbbce131f426319e8fa29.srt
+  - jpn (Subtitle 8): https://user-images.lasyhost.tech/subtitles/37c0904ac2bf51cb01852afc4299d774.srt
+  - kor (Subtitle 9): https://user-images.lasyhost.tech/subtitles/0f202c7dd595e1d612f94fe4cd98f3ec.srt
+  - dut (Subtitle 10): https://user-images.lasyhost.tech/subtitles/75633913759b8538318877ecac9f7de8.srt
+  - pol (Subtitle 11): https://user-images.lasyhost.tech/subtitles/7e52463c97777a37b7754b1c76ba3471.srt
+  - por (Subtitle 12): https://user-images.lasyhost.tech/subtitles/0e4ad38e82846a69dabe6ea72ee3a04a.srt
+  - por (Brazil): https://user-images.lasyhost.tech/subtitles/a52203447f15cf54229b32c2a34aeb05.srt
+  - tur (Subtitle 14): https://user-images.lasyhost.tech/subtitles/478abc03eba1d081730b9dcdc1f09120.srt
